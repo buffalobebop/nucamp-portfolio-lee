@@ -1,0 +1,217 @@
+/*
+
+
+
+
+color pallette::after
+
+jordy blue: #9AC4F8;
+zomp: #63A088;
+lapis lazuli: #376996;
+african violet: #B07BAC;
+alice blue: #EAF6FF;
+dark grey: #242424;
+
+
+
+
+*/
+
+* {
+ /* margin: 0; */
+  padding: 0;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Hanken Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+p {
+  font-family: "Andada Pro", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-size: 1.5rem;
+}
+li {
+  font-size: 1.5rem;
+}
+
+.hello {
+  background-color: #EAF6FF;
+}
+
+.hello .hellocontent {
+  margin: 100 auto;
+  padding: 100px 0 100px 50px;
+}
+
+.helloimage img {
+  border-radius: 50%;
+  border: 10px solid #9AC4F8;
+  margin: 25px 0;
+}
+
+.aboutcontent {
+  margin: 100px auto;
+  max-width: 1200px;
+  font-size: 1.5rem;
+}
+.ilove {
+  color: #ffffff;
+  background-image: url("../img/desk-3139127_1920.jpg");
+  padding: 100px 25px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.ilovebox {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 50px;
+}
+.responsive {
+  color: #ffffff;
+  background-color: #B07BAC;
+  padding: 100px 25px;
+}
+.responsive p {
+  padding: 25px 0;
+}
+.everywhere {
+  color: #ffffff;
+  background-image: url("../img/laptop-1205256_1920.jpg");
+  padding: 100px 25px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.everywherebox {
+   background: rgba(0, 0, 0, 0.5);
+  padding: 50px;
+}
+.skills {
+  color: #ffffff;
+  padding: 100px 25px;
+  background-color: #63A088;
+}
+.skills .skillslist h2 {
+  padding: 25px;
+}
+.skills .skillscontent i {
+  font-size: 15rem;
+}
+ 
+.skills ul li {
+  list-style-type: none;
+}
+
+.skills .skillslist i {
+  font-size: 2.5rem;
+}
+.education {
+  padding: 100px 0;
+}
+
+.education ul li {
+  list-style-type: none;
+  padding: 5px 0;
+}
+.education .center {
+  text-align: center;
+}
+.education .center {
+  font-size: 15rem;
+}
+.education h2{
+  padding: 25px;
+}
+.education .center i {
+  color: #376996;
+}
+.portfoliohead {
+  color: #ffffff;
+  background-color: #376996;
+  padding: 100px 0;
+}
+.portfolio .portfoliohead h1 {
+padding: 25px 0;
+}
+.portfolio .portfoliohead p {
+  padding: 25px 25px;
+}
+.card h2 {
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.card p {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.card {
+  border: 2px solid black;
+  margin: 100px 20px;
+}
+
+.cards a {
+  text-decoration: none;
+}
+
+.cards a:hover {
+  position: relative;
+  top: -10px;
+}
+
+.cards a:active {
+  position: relative;
+  top: 0;
+}
+form fieldset {
+  border: 2px solid #B07BAC;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 0;
+}
+.contact h1 {
+  padding: 50px 0;
+}
+.contact button {
+  float: left;
+}
+.contact {
+  padding: 50px 50px 100px;
+}
+form {
+  background-color: #ffffff;
+}
+.footer {
+  background-color: #242424;
+  color: #ffffff;
+  padding: 50px 25px;
+}
+.footer .footercontact {
+  padding: 15px;
+}
+.footer .copyright {
+  padding: 15px;
+}
+@media (max-width: 768px) {
+  .helloimage img {
+    width: 100%;
+    height: auto;
+  }
+  .aboutcontent {
+    padding: 50px 25px;
+  }
+  .skills .skillscontent i {
+    font-size: 10rem;
+  }
+  .skills .skillslist i {
+    font-size: 1.5rem;
+  }
+}
